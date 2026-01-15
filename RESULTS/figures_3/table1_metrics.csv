@@ -1,0 +1,4 @@
+Mode,SuccessRate,StepsToGoal_mean,StepsToGoal_std,TimeToGoal_mean,TimeToGoal_std,FrontOcc_mean,FrontOcc_std,Contacts_mean,Contacts_std
+A,0.000,400.00,0.00,4.000,0.000,4.60,0.12,0.00,0.00
+B,0.500,372.50,30.18,3.725,0.302,4.96,0.11,0.00,0.00
+C,1.000,172.95,5.74,1.729,0.057,3.81,0.27,0.00,0.00

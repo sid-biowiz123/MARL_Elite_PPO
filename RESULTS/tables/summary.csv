@@ -1,0 +1,10 @@
+mode,density,num_crowd,success_rate,disp_mean,disp_std,t_goal_mean
+A,high,160,0.0,0.396,0.0,
+A,low,60,0.0,1.453,0.0,
+A,medium,100,0.0,1.06,0.0,
+B,high,160,0.0,0.053,0.0,
+B,low,60,0.0,0.035,0.0,
+B,medium,100,0.0,0.002,0.0,
+C,high,160,0.0,0.956,0.0,
+C,low,60,0.0,1.72,0.0,
+C,medium,100,0.0,0.173,0.0,

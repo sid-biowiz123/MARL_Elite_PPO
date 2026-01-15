@@ -1,0 +1,148 @@
+{
+  "mode": "A",
+  "density": "medium",
+  "num_crowd": 100,
+  "max_steps": 500,
+  "results": [
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 0
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 1
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 2
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 3
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 4
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 5
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 6
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 7
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 8
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 9
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 10
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 11
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 12
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 13
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 14
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 15
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 16
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 17
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 18
+    },
+    {
+      "reached_goal": false,
+      "time_to_goal": null,
+      "elite_disp": 1.0604738709377959,
+      "steps": 500,
+      "seed": 19
+    }
+  ]
+}
